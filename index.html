@@ -1,1 +1,33 @@
 
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SR AI Cartoon Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<h1>🎬 SR AI Cartoon Studio</h1>
+<p>Free Bengali AI Cartoon Video Maker</p>
+
+<label>আপনার গল্প লিখুন</label>
+<textarea id="story" placeholder="এখানে বাংলা গল্প লিখুন..."></textarea>
+
+<button onclick="makeScript()">গল্প তৈরি করুন</button>
+<div id="result"></div>
+
+<label>ছবি আপলোড করুন</label>
+<input type="file" id="image" accept="image/*">
+
+<label>ভিডিও আপলোড করুন</label>
+<input type="file" id="video" accept="video/*">
+
+<button onclick="previewVideo()">ভিডিও দেখুন</button>
+<video id="preview" controls></video>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
