@@ -1,0 +1,32 @@
+
+const storyBox = document.getElementById("story");
+const generateBtn = document.getElementById("generate");
+const statusBox = document.getElementById("status");
+
+generateBtn.addEventListener("click", () => {
+  const topic = storyBox.value.trim();
+
+  if (!topic) {
+    statusBox.textContent = "আগে একটি গল্পের বিষয় লিখুন।";
+    return;
+  }
+
+  statusBox.textContent = "আপনার গল্প তৈরি হচ্ছে...";
+
+  const story = `
+আসসালামু আলাইকুম।
+
+গল্পের বিষয়: ${topic}
+
+একদিন একটি ছোট গ্রামে এই ঘটনা ঘটেছিল।
+সেখানে একজন মানুষ কঠিন পরিস্থিতির মুখোমুখি হয়।
+কিন্তু সততা, ধৈর্য ও আল্লাহর ওপর ভরসা
+তার জীবনে নতুন আশার আলো নিয়ে আসে।
+
+শিক্ষা: সবসময় সত্য ও ন্যায়ের পথে চলুন।
+আল্লাহর ওপর ভরসা রাখুন।
+  `;
+
+  storyBox.value = story;
+  statusBox.textContent = "গল্প তৈরি সম্পন্ন হয়েছে!";
+});
